@@ -25,9 +25,13 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 <img width="622" height="433" alt="Screenshot 2026-11-29 155800" src="https://github.com/user-attachments/assets/e49452fc-6052-483f-8186-ec598b62701b" />
 
 
-*
-
-
+* Select the XY plane and sketch a base plate using two circles and connecting lines.
+* Apply the required dimensions and create two holes on the base plate
+* Finish the sketch and use Extrude.
+* Create a rectangular vertical support on the base plate and extrude it.
+* Sketch the upper part with a circular end and a hole and extrude
+* Create a triangular supporting rib between the vertical support and the base plate using the Extrude or Rib feature.
+  
  
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
