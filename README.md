@@ -16,13 +16,13 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 <img width="623" height="380" alt="Screenshot 2026-11-29 155320" src="https://github.com/user-attachments/assets/dad89458-1930-4dec-9879-94ca8e394f8a" />
 
 
-<img width="638" height="400" alt="Screenshot 2026-11-29 155446" src="https://github.com/user-attachments/assets/d8ffb20b-aa94-499f-917a-3a52d17921c8" />
+<img width="628" height="380" alt="Screenshot 2026-11-29 155446" src="https://github.com/user-attachments/assets/d8ffb20b-aa94-499f-917a-3a52d17921c8" />
 
 
-<img width="677" height="481" alt="Screenshot 2026-11-29 155634" src="https://github.com/user-attachments/assets/50377e6b-598d-478f-880b-d9e33c9f1d66" />
+<img width="628" height="380" alt="Screenshot 2026-11-29 155634" src="https://github.com/user-attachments/assets/50377e6b-598d-478f-880b-d9e33c9f1d66" />
 
 
-<img width="622" height="433" alt="Screenshot 2026-11-29 155800" src="https://github.com/user-attachments/assets/e49452fc-6052-483f-8186-ec598b62701b" />
+<img width="628" height="380" alt="Screenshot 2026-11-29 155800" src="https://github.com/user-attachments/assets/e49452fc-6052-483f-8186-ec598b62701b" />
 
 
 * Select the XY plane and sketch a base plate using two circles and connecting lines.
@@ -34,11 +34,11 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
   
  
 ## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
+<img width="572" height="436" alt="Screenshot 2026-11-29 160826" src="https://github.com/user-attachments/assets/0bb2f316-e03a-41fe-8ac0-404f570ae18c" />
 
 Output:
 
-<img width="572" height="436" alt="Screenshot 2026-11-29 160826" src="https://github.com/user-attachments/assets/0bb2f316-e03a-41fe-8ac0-404f570ae18c" />
+<img width="927" height="653" alt="Screenshot 2026-11-30 161306" src="https://github.com/user-attachments/assets/96f3bdc5-daf5-407e-b391-206372110ffd" />
 
 
 ## RESULT: 
